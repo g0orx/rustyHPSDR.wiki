@@ -17,4 +17,4 @@ So far I have a receiver working including CTUN (Click Tuning) and a Subrx.
 
 Test Video
 
-![Video](https://github.com/g0orx/rustyHPSDR/blob/main/images/video1.mkv)
+![Video](https://github.com/g0orx/rustyHPSDR/blob/main/images/video1.mp4)
