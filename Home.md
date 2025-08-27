@@ -8,8 +8,6 @@ This is currently a work in progress and is being written to enable me to learn 
 
 I am using my Linux port of WDSP for which I used bindgen (https://github.com/mozilla/cbindgen) to take the C header file and create a Rust module with all function headers and constants (https://github.com/g0orx/rustyHPSDR/blob/main/src/wdsp/mod.rs).
 
-So far I have a receiver working including CTUN (Click Tuning) and a Subrx.
+![Screenshot](https://github.com/g0orx/rustyHPSDR/blob/main/images/1rx.png)
 
-![Screenshot](https://github.com/g0orx/rustyHPSDR/blob/main/images/screenshot2.png)
-
-![Screenshot](https://github.com/g0orx/rustyHPSDR/blob/main/images/screenshot3.png)
+![Screenshot](https://github.com/g0orx/rustyHPSDR/blob/main/images/2rx.png)
