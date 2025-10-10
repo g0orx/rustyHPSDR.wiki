@@ -2,12 +2,10 @@
 
 A Rust application that supports the OpenHPSDR network protocols 1 and 2.
 
-![Screenshot](https://github.com/g0orx/rustyHPSDR/blob/main/images/discovery2.png)
+![Screenshot](https://github.com/g0orx/rustyHPSDR/blob/main/images/discovery.png)
 
 This is currently a work in progress and is being written to enable me to learn Rust.
 
 I am using my Linux port of WDSP for which I used bindgen (https://github.com/mozilla/cbindgen) to take the C header file and create a Rust module with all function headers and constants (https://github.com/g0orx/rustyHPSDR/blob/main/src/wdsp/mod.rs).
 
-![Screenshot](https://github.com/g0orx/rustyHPSDR/blob/main/images/1rx.png)
-
-![Screenshot](https://github.com/g0orx/rustyHPSDR/blob/main/images/2rx.png)
+![Screenshot](https://github.com/g0orx/rustyHPSDR/blob/main/images/latest.png)
