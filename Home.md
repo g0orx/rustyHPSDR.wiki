@@ -8,9 +8,7 @@ This is currently a work in progress and is being written to enable me to learn 
 
 I am using my Linux port of WDSP for which I used bindgen (https://github.com/mozilla/cbindgen) to take the C header file and create a Rust module with all function headers and constants (https://github.com/g0orx/rustyHPSDR/blob/main/src/wdsp/mod.rs).
 
-<div align="center">
-Apache Labs ANAN-100D Running Protocol 1
-</div>
+<div align="center">Apache Labs ANAN-100D Running Protocol 1</div>
 ![Screenshot](https://github.com/g0orx/rustyHPSDR/blob/main/images/ANAN100D.png)
 
 Apache Labs ANAN-8000DLE Running Protocol 2
