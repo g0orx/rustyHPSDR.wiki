@@ -12,8 +12,10 @@ I am using my Linux port of WDSP for which I used bindgen (https://github.com/mo
 
 ![Screenshot](https://github.com/g0orx/rustyHPSDR/blob/main/images/ANAN100D.png)
 
-Apache Labs ANAN-8000DLE Running Protocol 2
+<div align="center">Apache Labs ANAN-8000DLE Running Protocol 2</div>
+
 ![Screenshot](https://github.com/g0orx/rustyHPSDR/blob/main/images/ANAN8000DLE.png)
 
-Hermes Lite 2 Running Protocol 1
+<div align="center">Hermes Lite 2 Running Protocol 1</div>
+
 ![Screenshot](https://github.com/g0orx/rustyHPSDR/blob/main/images/HL2.png)
