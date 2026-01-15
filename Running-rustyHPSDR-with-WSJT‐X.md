@@ -70,3 +70,20 @@ Monitor of Virtual Audio 2
 <img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/pavucontrol_output.png">
 
 <img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/pavucontrol_input.png">
+
+# Configure rustyHPSDR
+
+## Enable CAT by clicking on the CAT button on the main screen.
+
+## Enable Local Audio Output for the receiver
+
+### Click on the **Configure** button and select the **Receiver** tab
+
+Click on the **Enable Local Output Device** checkbox and select **default**
+
+<img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/receiver_config.png">
+
+
+
+
+
