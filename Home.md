@@ -22,6 +22,8 @@ I am using my Linux port of WDSP for which I used bindgen (https://github.com/mo
 
 # Building rustyHPSDR
 
+The latest source tree includes WDSP, libspecbleach and rnnoise which are compiled and linked as static libraries as part of the Cargo build process.
+
 ## Build pre-requisises
 <pre>
 sudo apt install -y build-essential curl git libfftw3-dev libgtk-4-dev libasound2-dev
