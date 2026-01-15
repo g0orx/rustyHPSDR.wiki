@@ -1,5 +1,3 @@
-# rustyHPSDR
-
 # Building rustyHPSDR
 
 The latest source tree includes WDSP, libspecbleach and rnnoise which are compiled and linked as static libraries as part of the Cargo build process.
