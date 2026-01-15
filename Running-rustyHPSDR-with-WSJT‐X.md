@@ -96,6 +96,29 @@ Click on the **Enable Local Mic Input Device** checkbox and select **default**
 <img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/rustyHPSDR_config_microphone.png">
 
 
+# Configure WSJT-X
+
+## Click on **File** and the click on **Settings ...**
+
+## Select the **Radio** tab
+
+### Select **Kenwood TS-2000** for the **Rig**
+
+### Enter **127.0.0.1:19001** for the **Serial Port**
+
+### The **Baud Rate** can be any setting as it is not used
+
+### Select CAT for the PTT Method
+
+<img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/wsjtx_settings_radio.png">
+
+## Select the **Audio** tab
+
+## Select **default** and **Mono** for both **Input** and **Output**
+
+<img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/wsjtx_settings_audio.png">
+ 
+
 
 
 
