@@ -1,4 +1,4 @@
-# Audi Devices
+# Audio Devices
 
 You can use a real audio device for the connections between rustyHPSDR and WSJT-X.  However, it is easy to implement a couple of wirtual audio devices with PipeWire that can be used.
 
