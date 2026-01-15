@@ -75,7 +75,7 @@ Monitor of Virtual Audio 2
 
 ## Enable CAT
 
-### Click on the CAT button on the main screen so that it is highlighted.
+Click on the CAT button on the main screen so that it is highlighted.
 
 ## Enable Local Audio Output for the receiver
 
