@@ -50,3 +50,53 @@ dpkg -i target/debian/rustyhpsdr_0.1.0-1_amd64.deb
 <pre>
 dpkg -i target/debian/rustyhpsdr_0.1.0-1_arm64.deb
 </pre>
+
+# Running rustyHPSDR with WSJT-X
+
+You can use a real audio device for the connections between rustyHPSDR and WSJT-X.  However, it is easy to implement a couple of wirtual audio devices with PipeWire that can be used.
+
+## Create a local config directory (if it doesn't exist)
+<pre>
+mkdir -p ~/.config/pipewire/pipewire.conf.d/
+</pre>
+
+## edit ~/.config/pipewire/pipewire.conf.d/virtual-sinks.conf using your favorite text editor and insert
+<pre>
+context.modules = [
+    { name = libpipewire-module-loopback
+        args = {
+            node.description = "Virtual Audio 1"
+            capture.props = {
+                node.name = "v_sink_1"
+                media.class = "Audio/Sink"
+                audio.position = [ FL FR ]
+            }
+            playback.props = {
+                node.name = "v_source_1"
+                node.passive = true
+            }
+        }
+    }
+    { name = libpipewire-module-loopback
+        args = {
+            node.description = "Virtual Audio 2"
+            capture.props = {
+                node.name = "v_sink_2"
+                media.class = "Audio/Sink"
+                audio.position = [ FL FR ]
+            }
+            playback.props = {
+                node.name = "v_source_2"
+                node.passive = true
+            }
+        }
+    }
+]
+</pre>
+
+## Save the file and exit the editor
+
+##Restart PipeWire
+<pre>
+systemctl --user restart pipewire
+</pre>
