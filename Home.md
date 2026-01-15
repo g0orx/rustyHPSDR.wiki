@@ -61,7 +61,9 @@ mkdir -p ~/.config/pipewire/pipewire.conf.d/
 </pre>
 
 ## create the config file
-### edit ~/.config/pipewire/pipewire.conf.d/virtual-sinks.conf using your favorite text editor
+### nano ~/.config/pipewire/pipewire.conf.d/virtual-sinks.conf
+Or use you favorite text editor.
+
 ### insert the following text
 <pre>
 context.modules = [
