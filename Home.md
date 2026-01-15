@@ -105,3 +105,18 @@ context.modules = [
 <pre>
 systemctl --user restart pipewire
 </pre>
+
+##pavuccontrol
+You should now see 2 new devices.
+
+###Output Devices tab:
+
+Virtual Audio 1
+Virtual Audio 2
+
+###Input Devices tab:
+
+Monitor of Virtual Audio 1
+Monitor of Virtual Audio 2
+
+
