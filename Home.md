@@ -60,7 +60,8 @@ You can use a real audio device for the connections between rustyHPSDR and WSJT-
 mkdir -p ~/.config/pipewire/pipewire.conf.d/
 </pre>
 
-## edit ~/.config/pipewire/pipewire.conf.d/virtual-sinks.conf using your favorite text editor and insert
+## edit ~/.config/pipewire/pipewire.conf.d/virtual-sinks.conf using your favorite text editor
+### insert the following text
 <pre>
 context.modules = [
     { name = libpipewire-module-loopback
@@ -94,7 +95,7 @@ context.modules = [
 ]
 </pre>
 
-## Save the file and exit the editor
+### Save the file and exit the editor
 
 ##Restart PipeWire
 <pre>
