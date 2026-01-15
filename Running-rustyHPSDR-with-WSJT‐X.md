@@ -77,9 +77,9 @@ Monitor of Virtual Audio 2
 
 Click on the CAT button on the main screen so that it is highlighted.
 
-## Enable Local Audio Output for the receiver
-
 <img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/rustyHPSDR_CAT.png">
+
+## Enable Local Audio Output for the receiver
 
 ### Click on the **Configure** button and select the **Receiver** tab
 
