@@ -81,7 +81,7 @@ Monitor of Virtual Audio 2
 
 Click on the **Enable Local Output Device** checkbox and select **default**
 
-<img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/receiver_config.png">
+<img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/rustyHPSDR_config_receiver.png">
 
 
 
