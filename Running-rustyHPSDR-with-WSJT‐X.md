@@ -95,6 +95,7 @@ Click on the **Enable Local Mic Input Device** checkbox and select **default**
 
 <img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/rustyHPSDR_config_microphone.png">
 
+### Click on **OK**
 
 # Configure WSJT-X
 
@@ -119,7 +120,24 @@ Click on the **Enable Local Mic Input Device** checkbox and select **default**
 <img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/wsjtx_settings_audio.png">
  
 
+# Configure pavucontrol
 
+## Select the **Playback** tab
 
+## Click on **Tune** on WSJT-X
 
+### Select **Virtual Audio 1** for **PipeWire ALSA [rustyHPSDR]**
 
+### Select **Virtual Audio 2** for **PipeWire ALSA [wsjtx]**
+
+<img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/pavucontrol_wsjtx_output.png">
+
+## Click on **Tune" on WSJT-X to turn off transmitting
+
+## Select the **Recording** tab
+
+### Select **Monitor of Virtual Audio 2** for **PipeWire ALSA [rustyHPSDR]**
+
+### Select **Monitor of Virtual Audio 1** for **PipeWire ALSA [wsjtx]**
+
+<img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/pavucontrol_rusty_input.png">
