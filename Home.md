@@ -110,13 +110,13 @@ systemctl --user restart pipewire
 You should now see 2 new devices.
 
 ###Output Devices tab:
-
+<pre>
 Virtual Audio 1
 Virtual Audio 2
-
+</pre>
 ###Input Devices tab:
-
+<pre>
 Monitor of Virtual Audio 1
 Monitor of Virtual Audio 2
-
+</pre>
 
