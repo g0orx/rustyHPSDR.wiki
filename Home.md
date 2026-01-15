@@ -120,3 +120,6 @@ Monitor of Virtual Audio 1
 Monitor of Virtual Audio 2
 </pre>
 
+<img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/pavucontrol_output.png">
+
+<img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/pavucontrol_input.png">
