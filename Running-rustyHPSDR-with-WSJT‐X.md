@@ -79,11 +79,22 @@ Click on the CAT button on the main screen so that it is highlighted.
 
 ## Enable Local Audio Output for the receiver
 
+<img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/rustyHPSDR_CAT.png">
+
 ### Click on the **Configure** button and select the **Receiver** tab
 
 Click on the **Enable Local Output Device** checkbox and select **default**
 
 <img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/rustyHPSDR_config_receiver.png">
+
+## Enable **Local Mic Input Device**
+
+### Click on the **Configure** button and select the **Microphone** tab
+
+Click on the **Enable Local Mic Input Device** checkbox and select **default**
+
+<img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/rustyHPSDR_config_microphone.png">
+
 
 
 
