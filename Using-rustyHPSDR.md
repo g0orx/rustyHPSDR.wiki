@@ -26,6 +26,13 @@ The display can be resized by dragging the edges of the display or by clicking o
 ## Spectrum Display
 
 ### High/Low
-The high and low dBm marker lines can be adjusted using the mouse scroll wheel. If the Mouse is moved to the left hand side of the Spectrum window the cursor changes. In the top third you can scroll the mouse up and down to adjust the high value. In the bottom third you can use the mouse to adjust the low value.  In the middle you can use the mouse to move both high and low up or down.
+The high and low dBm marker lines can be adjusted using the mouse scroll wheel. If the Mouse is moved to the left hand side of the Spectrum window the cursor changes. In the top third you can scroll the mouse up and down to adjust the high value. In the bottom third you can scroll the mouse to adjust the low value.  In the middle you can scroll the mouse to move both high and low up or down.
 
 <img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/cursor.png">
+
+### Frequency
+You can use the mouse to click on a frequency in both the spectrum and waterfall windows to change to that frequency, and the whole spectrum and waterfall will move.  It **CTUN** (Click to Tune) is enabled the Spectrum and Waterfall will not move but the frequency cursor will move to that frequency. Note the frequency will be set to a value that is aligned with the **Tune Step**.
+
+You can use the scroll wheel in both the spectrum and waterfall displays to scroll the frequency up/down by the amount that **Tune Step** is set to.
+
+<img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/CTUN.png">
