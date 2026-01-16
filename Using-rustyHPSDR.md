@@ -13,6 +13,12 @@ You can enter an IP address in **Manual IP** and click on **Discover Manual IP" 
 
 # Display
 
+When first started rustyHPSDR will display 2 receivers.
+
 <img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/first.png">
+
+Clicking on **RX2** will turn off/on the second receiver display.
+
+The display can be resized by dragging the edges of the display or by clicking on the Maximize/Minimize icon.
 
 
