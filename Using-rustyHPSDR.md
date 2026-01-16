@@ -36,3 +36,12 @@ You can use the mouse to click on a frequency in both the spectrum and waterfall
 You can use the scroll wheel in both the spectrum and waterfall displays to scroll the frequency up/down by the amount that **Tune Step** is set to.
 
 <img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/CTUN.png">
+
+### Audio
+
+By default the audio is sent back to the radio for output.  You can configure the audio to be played out to an audio device on the computer by selecting **Configure** and selecting the **Receiver** tab. Click on the **Enable Local Output Device" checkbox and select **default** for the device. You can then use pavucontrol to route the output to the required device by clicking on the **Playback** tab in pavucontrol and the selecting the device for the output labelled **PipeWire ALSA [rustyHPSDR]**.
+
+<img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/audio.png">
+
+<img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/pavucontrol_audio.png">
+
