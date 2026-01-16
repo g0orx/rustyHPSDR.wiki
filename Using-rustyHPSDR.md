@@ -6,3 +6,13 @@ rustyHPSDR will try to discover any HPSDR compatible devices on all the network 
 
 
 <img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/discovery.png">
+
+Simply select the device you want to use and click on **Start**
+
+You can enter an IP address in **Manual IP** and click on **Discover Manual IP" to try to discover a known device that is on a different sub-net that does not see the broadcast discovery packets.  If found it will appear in the list of devices.
+
+# Display
+
+<img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/first.png">
+
+
