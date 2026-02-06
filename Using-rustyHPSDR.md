@@ -21,7 +21,13 @@ When first started rustyHPSDR will display 2 receivers.
 Clicking on **RX2** will turn off/on the second receiver display.
 
 ## Display size
-The display can be resized by dragging the edges of the display or by clicking on the Maximize/Minimize icon.
+The display can be resized by dragging the edges of the display or by clicking on the Maximize/Minimize icon. You can also press F11 to Maximize/Minimize the window.
+
+<img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/fullscreen-F11.png">
+
+You can also use Shift-F11 to Maximize/Minimize the window without the  title bar.
+
+<img src="https://github.com/g0orx/rustyHPSDR/blob/main/images/fullscreen-Shift-F11.png">
 
 ## Spectrum Display
 
